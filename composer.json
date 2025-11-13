@@ -1,0 +1,38 @@
+{
+    "name": "edgebranding/style-preview",
+    "description": "A Statamic fieldtype that renders an HTML preview styled using values from sibling fields.",
+    "autoload": {
+        "psr-4": {
+            "Edgebranding\\StylePreview\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Edgebranding\\StylePreview\\Tests\\": "tests"
+        }
+    },
+    "require": {
+        "statamic/cms": "^5.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "pixelfear/composer-dist-plugin": true
+        }
+    },
+    "extra": {
+        "statamic": {
+            "name": "Style Preview",
+            "description": "HTML preview fieldtype styled dynamically from other fields."
+        },
+        "laravel": {
+            "providers": [
+                "Edgebranding\\StylePreview\\ServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
