@@ -1,5 +1,6 @@
 {
     "name": "edgebranding/style-preview",
+    "license": "proprietary",
     "description": "A Statamic fieldtype that renders an HTML preview styled using values from sibling fields.",
     "autoload": {
         "psr-4": {
