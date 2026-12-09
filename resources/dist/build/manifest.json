@@ -1,14 +1,11 @@
 {
-  "resources/js/cp.css": {
-    "file": "assets/cp-939a3566.css",
-    "src": "resources/js/cp.css"
-  },
   "resources/js/cp.js": {
-    "css": [
-      "assets/cp-939a3566.css"
-    ],
-    "file": "assets/cp-2f257a60.js",
+    "file": "assets/cp-BH7bFKct.js",
+    "name": "cp",
+    "src": "resources/js/cp.js",
     "isEntry": true,
-    "src": "resources/js/cp.js"
+    "css": [
+      "assets/cp-CkXvkWy_.css"
+    ]
   }
 }

@@ -5,14 +5,14 @@
 </template>
 
 <script>
+import { FieldtypeMixin as Fieldtype } from '@statamic/cms';
+
 export default {
     mixins: [Fieldtype],
 
-    inject: ['storeName'],
-
     computed: {
         formValues() {
-            return this.$store.state.publish[this.storeName].values || {};
+            return this.publishContainer.values || {};
         },
 
         template() {
@@ -21,14 +21,14 @@ export default {
 
         sourceHandles() {
             const raw = this.config.source_fields || '';
-            return raw.split(',').map(h => h.trim()).filter(Boolean);
+            return raw.split(',').map((h) => h.trim()).filter(Boolean);
         },
 
         templateData() {
             const data = {};
             const form = this.formValues;
 
-            this.sourceHandles.forEach(handle => {
+            this.sourceHandles.forEach((handle) => {
                 data[handle] = form[handle];
             });
 
@@ -48,7 +48,7 @@ export default {
     methods: {
         interpolateTemplate(template, data) {
             return template.replace(/{{\s*([\w.]+)\s*}}/g, (match, key) => {
-                return key in data ? data[key] : '';
+                return key in data && data[key] != null ? data[key] : '';
             });
         },
 
@@ -60,7 +60,7 @@ export default {
             const r = Math.round(255 * (1 - ratio));
             const g = Math.round(180 * ratio);
             return `rgb(${r}, ${g}, 90)`;
-        }
+        },
     },
 };
 </script>

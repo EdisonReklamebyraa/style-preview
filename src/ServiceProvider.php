@@ -1,9 +1,9 @@
 <?php
 
-namespace Edgebranding\StylePreview;
+namespace Properti\StylePreview;
 
 use Statamic\Providers\AddonServiceProvider;
-use Edgebranding\StylePreview\Fieldtypes\StylePreviewFieldtype;
+use Properti\StylePreview\Fieldtypes\StylePreviewFieldtype;
 
 class ServiceProvider extends AddonServiceProvider
 {

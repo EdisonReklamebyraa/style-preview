@@ -1,22 +1,16 @@
 {
-    "name": "edgebranding/style-preview",
-    "license": "proprietary",
+    "name": "properti/style-preview",
     "description": "A Statamic fieldtype that renders an HTML preview styled using values from sibling fields.",
+    "type": "statamic-addon",
+    "license": "proprietary",
     "autoload": {
         "psr-4": {
-            "Edgebranding\\StylePreview\\": "src"
-        }
-    },
-    "autoload-dev": {
-        "psr-4": {
-            "Edgebranding\\StylePreview\\Tests\\": "tests"
+            "Properti\\StylePreview\\": "src"
         }
     },
     "require": {
-        "statamic/cms": "^5.0"
-    },
-    "require-dev": {
-        "orchestra/testbench": "^9.0"
+        "php": "^8.3",
+        "statamic/cms": "^6.0"
     },
     "config": {
         "allow-plugins": {
@@ -30,7 +24,7 @@
         },
         "laravel": {
             "providers": [
-                "Edgebranding\\StylePreview\\ServiceProvider"
+                "Properti\\StylePreview\\ServiceProvider"
             ]
         }
     },

@@ -1,6 +1,6 @@
 <?php
 
-namespace Edgebranding\StylePreview\Fieldtypes;
+namespace Properti\StylePreview\Fieldtypes;
 
 use Statamic\Fields\Fieldtype;
 
